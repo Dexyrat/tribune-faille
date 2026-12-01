@@ -1,6 +1,24 @@
 {
- "generated": "2026-11-30T23:36:16Z",
+ "generated": "2026-12-01T12:07:51Z",
  "items": [
+  {
+   "t": "LEC : Movistar KOI veut instaurer une taxe de 25 000 € par import",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3RnX1VnMlQwQ3hyVmJ2UVN1aGY2UERRQmNDcnlmMUF6OFhxa2dtR2Q2Y2JpaWJWV0lUWkpiZjJjVDBvaVV6Rkp6YUlobXJYVDhsckQ2WGVtUGhnMFpWb2tZRm9qSllWelBlTDUtT0Z3UEF2ZkRNZlN0eWlvYUxxSHRYUTh1WXFoZzFnVnpxd1RDSG8zb3dnVmwwajRZQ1ZXT3ZRdkFn?oc=5",
+   "src": "E.SPORT.FR",
+   "d": "2026-12-01T12:00:00Z",
+   "leagues": [
+    "lec"
+   ]
+  },
+  {
+   "t": "Mercato LoL LEC : G2 Esports s'explique sur l'affaire Perkz, le salary cap et son nouveau roster pour la saison 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmRoNFJWYTJRVzVkWkJFdXNEMUtBWmR4cC05OGVRd04tZ1h2X2VQY3JkYjJKcmpDVV83LXlOWG40S1k2Y1dRVlFwZHprMWpTN054SlV5NkZ5VmpRXzUwT1JNbmUwV2prOTFkTVpaWGtPTThGV1pJaEx2WlhKUXc4RnM2TmpfMjN1UFplSXpDNklubmRZaU1XYzFmemw3MThmTVpaTEpNejExR1gwX3VuYXdlUm5paXgzNDZlTWFxY1RCZDRJRE8zVnQ2R0cwajJkYWxaNzhNdlZLUEZwenNwOGhkckJMR3ZjbGdhNA?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-01T06:57:58Z",
+   "leagues": [
+    "lec"
+   ]
+  },
   {
    "t": "Mercato LoL LEC : G2 Esports officialise son roster 2027 avec Rooster, Lyncas et Mikyx",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGwwMi1QYVJhWjk2WndXVEhqcTYzQkd2akZlTHpnTmdGSVVkemJaY1JBWm0zYVMyaUJMa050OExzbm9nYWVTQUZ0aFdFbkhFWF9xLXhYUl94QmZxOTVsZnVhRXRENWQ3b2lVdDNVWm9YNWRtNm5xZ0RfSnZ5TEpFRF9jSnk5eDRWdTB6RDF2TjNFcllZcVdtdjBLYjFoTnlzQjRWNlhvWE9sb285MTlFMUZHZVZmM1BRaHFzRWdIVGdHb2RyRkNz?oc=5",
@@ -15,15 +33,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYy1LOEFreFVHVGpaRG1YNkFOYXVKbEpYN2xpLWZWU2xQd19ZYU5GWlhFb3FUamlfdnp3NGxueGpLY1pXUGZQek40eW13bngwektfbXdBWmw5ZFd2QXIyMGtpb1JhdlI2YlhGM0xUbkFRTVhkNHYzSUxYdURyeW9zYmVmLUJWdUx4NGtHbGlES1dCcFc0Y3E2bmtUOEd4bXV1U0lrand1M1d4M2Y3N1NTSWMwX2dDZGlObjY4Y196M0FMRUxXV1RMLUVXYV8yY2hhZ2xsNmpkSE9xWVZEMjhGRER4Y3JSZlRNcEpMUC05dndwdVlhVEcyWk1zNExNM2piOWxhUA?oc=5",
    "src": "Team-aAa",
    "d": "2026-11-30T12:35:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "PGL Major Singapour : NIP – NAVI en direct",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNR2FuS1ZvSkdtMEsxM0lsUmhWcjBmMjBYVnFfQXo3X0swS2xPOUF0T0hab0YwVm1XWXY1YUx1bVhfd25yQ1lZSEg1R0lzblZkdU9vS2xZaWxBT0N1VGdPNWVGQ0tMOTQ3M0Z4dXYzNWlOeE5KT2w5TlFsY2hxcjA?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-11-30T10:50:00Z",
    "leagues": [
     "lec"
    ]
@@ -101,12 +110,12 @@
    ]
   },
   {
-   "t": "PGL Major Singapour : G2 – The One en direct",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnFuNXhxaWZvTlhBX1pDSUF4SHlOR2ljcldmQ0tsbS0xNThPX2VLOHp2NHhWMnV1aFl6S0ZwenNyQ0ZQbWJUaW5rcUJNOFpxdjVMUnBQZkg4M0lEdmhSTlJ1RHVpU0tuZHFXLVJBNDJTQzRvUXBCUG5QMHRoQ3NleWtB?oc=5",
+   "t": "PGL Major Singapour : The MongolZ – FlyQuest en direct",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHc2a2wxV3ZsUnJ1bTdlYmhoWFFILTRrQlo5UXBBMWwzYnFBYll0TnhFc1JodVBpLTEwYkRYZm9TeERzcDlkVi1JWFU1UklFQV9sNmUwWm1zc2FqZVdyUWVEMlJndVJjcmRWaUlCeVdpdERxdUFoUUg5ZncxMHEtR0FUSDZtanRpaFRfbS15RQ?oc=5",
    "src": "E.SPORT.FR",
-   "d": "2026-11-29T07:50:00Z",
+   "d": "2026-11-29T06:45:00Z",
    "leagues": [
-    "lec"
+    "lcs"
    ]
   },
   {
@@ -119,21 +128,21 @@
    ]
   },
   {
+   "t": "Mercato LoL LCS : Cloud9 officialise les départs de Thanatos, Tactical et Vulcan",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONjUxc1ZMb3BIZ3BTTDZjN1FPZGxhbjNtcC1FLU45cDQyNWlUa3h0TkVVUklnUEZ3R0IyVGlkbU55cHRaU1QyQzc4Qkk2UThvZHhGb0JKLWZiN1JaV255REMyaGVFb2xKTVlHRTFEMGQ5MDdMN2hndkxfR1MydmJLYjM3Wm5OS1kwOE9Va2JPT0ZvRkZrcmRhTE5NUi1WRmRUMXBFTFJOSnRNQTZCOWYzXzRJQ0VnVFJyT2ZtV3pFYw?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-11-28T06:24:14Z",
+   "leagues": [
+    "lcs"
+   ]
+  },
+  {
    "t": "Mercato LoL LEC : G2 Esports officialise le départ de BrokenBlade après cinq saisons",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLW1QRjdlY19JUDFXOWlJem9TOVdoR0tQTU5nOG40cnN6UE4xblowbnU1SW02TUk4QmhNRGdzeFhxaVdhMFF6Z3JCcDlRalhkdnQxWXIyT24zNUJRMzE1bEpfUFJuWmllLVFjX1RwY01mX083NFRoWEt2ZmlRaUY2RUlXZTNZNGZ0LVhhTTVwakhjcG53cWxNenFGb2RhLTBGWW8zTGtpbzNrOThfS0tvUWRUNGpWUVFyNm5MSUxDSFFpVEJHc3c?oc=5",
    "src": "Team-aAa",
    "d": "2026-11-28T06:14:27Z",
    "leagues": [
     "lec"
-   ]
-  },
-  {
-   "t": "« Gagner les Worlds plusieurs fois » : le rêve fou de Gentle Mates sur Rocket League",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVgtNk9yOV9xaDlMVEFUMXhaQ0NSMzZnZV9KQWpiNUg1VVpYMmJPMno2SUVpSldVSEYzTGRFcDhRajRxa1pZc0RRaVFHTUF3UmdlcFZyRUFwaGxnOHgyWGIxRzN2eEJ0TGNnSGJnVER2R2pUVnVOSWJlcW5BbXFDd2wzMjVpV09aYjJEVmNsc21qOUpaSGFZSUlsRnY0bXZvcmVxd21WcHFDU2R2SGc1MDNTUks?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-11-27T19:00:00Z",
-   "leagues": [
-    "worlds"
    ]
   },
   {
@@ -188,6 +197,15 @@
    "d": "2026-11-26T10:37:23Z",
    "leagues": [
     "lcs"
+   ]
+  },
+  {
+   "t": "Mercato LoL LCK : Dplus KIA recrute Delight, acte le départ de Career et boucle son roster pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc1g3Z3hNcENCM29KM3JVb2dLNGp4cUtiTzNycV9pclBjS1NQV254U2ktYWlvY25ZSFhxSjdlRnhJQ3dwTFV0b0Jjc204WFpHbUhLdlZ1Y0V5VUlsdU5FMVdQQjBHNEpYSzVTVlc5UzRlTk1RQWp6TGRBeHVEajJsZlhqZEZiVS1XZ0JDczRtTE1wRjZvOF9Gc0toMU9ULWJXTF93WW1rbmlhWXh0d1l5bVJtRkl6SjdsUG9SdElZSFVWTVVMcmpTdEVaQzBxWWo5RVU0bm9hMHFEQQ?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-11-26T10:10:00Z",
+   "leagues": [
+    "lck"
    ]
   },
   {
@@ -270,42 +288,6 @@
    "d": "2026-11-24T16:01:00Z",
    "leagues": [
     "lec"
-   ]
-  },
-  {
-   "t": "Mercato LoL LCK : Gen.G officialise Siwoo, Sharvel et Cloud, et acte le départ de Duro",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZk5PMHF0Wmx5aG1BRE8taXU3TG9wVmtGWUI0b0oxcEY5MGxMMEt6WEs2N3N2V0dSd2Exb0phM1VlRTBieUxtRTBERXJ0TEFDWXhLaFJ0ZnhrSTFlVkpxd1FwY2ZzcGVUTTZaNTBGUkQ1STROeHcyV3pNNUNyYWFRaFpJOFB2Y0NVY2ZWRHRxUndUQ1dSU2xiWXRLZ1BxWjRBcVRzWDc4YUpjeF9VNjJveWp5Q3Vicm9KM1N5Mmp5YVJ4VnZ4VHc?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-11-24T12:26:05Z",
-   "leagues": [
-    "lck"
-   ]
-  },
-  {
-   "t": "Mercato LoL LCK : Hanwha Life Esports officialise le recrutement de Canyon dans la jungle pour 2027",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzBTcWFmeU9EZk5zR20tVllSdzZ0X0N2bm1zZkZfZkpIR0pLUTdneFNyaDQteC1tQ0R5MzVlVUNYNXNXMzZ6UVNWdUxvSEk3OVhTeEFzcmJheE9tR0VtZTBvUUwyTDQ3djlXb0wxUVdGSVNKTUdMNjhOakxMWkI2WGVTdTZURTM3VkUtZ0lEbXA1dC1CVGNNMVZhckl1bTlueV9LYnRFbldMOWl1TW5MQ1RHWTZpelI0NlRKOF80SmF6Yjc1X3h4QnFsLW03OEk4YTlLcTh1dzlGUQ?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-11-24T10:36:15Z",
-   "leagues": [
-    "lck"
-   ]
-  },
-  {
-   "t": "Mercato LoL LFL : la Karmine Corp Blue officialise les départs de Yukino, Kamiloo, Prime et Fara",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRUUybXVqd3U0Xzd1SjBVekJ4NjZGck5VVUtXWWhxY0pVSk9DMmt2U1VNcWdleDJkZnJ3QWVsOElOS09lM19KNEhPZHNxd0RtTW5HdmdsY2l2VlBEbURFOFladENGdlVCeGxLeVJOeUxkTU92d2ZtMnRxYk1LZnA5YTRIR1BVR1hsYW9kT0wtdDJqeXFDd3UyZzVrXzA5ajRtWUFsd3oyMTNSLXY3and1QXo0Z1dUdDlVOGdiTWxhVkM3LU53WHJ4aEd4RjN1RDRER1Vz?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-11-24T10:27:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "Un Français est en finale des Worlds 2018 sur League of Legends",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHE1anczZVhuQi1pOGtaUlc0SXNjNDQ5cHdpaFdEd3UxS3dmX2ZJYzlsYlRxS3M4dVk5aERhdTVSMlJ4UjRNdVhaSWJNRmJQMEhObWVCU1R3LW5wUUlUTWoybm9QZnBPZGR3VmFPc0x1SVBPMXN6STI1YVlUUnFvUDZPOEpxMVM3UXRxTlBzdXhobGdhV0RLTGJn?oc=5",
-   "src": "Dexerto.fr",
-   "d": "2026-11-24T08:00:00Z",
-   "leagues": [
-    "worlds"
    ]
   }
  ]
