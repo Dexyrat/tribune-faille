@@ -1,11 +1,20 @@
 {
- "generated": "2026-12-08T14:08:08Z",
+ "generated": "2026-12-09T00:55:08Z",
  "items": [
+  {
+   "t": "Kameto sur les finances de la KC : \"On voit enfin la lumière au bout du tunnel\"",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVpHZjJrVFpacm9TczlhV3gzTjRxNWFsU3Y2Tl9kdmE1bjB0NmlkRkZvN2RnV0J5ZllfczJWc0FyN21yYXRvVTA2cFhMOTg3S3VpYklLcjdnVzNFRjlEQ2liblZoWDRPRDJHeW5Xa0tiYVZod1p4LXRVREVyTWJSUURleU5xQlRoUjlQam9GMU13SFhfTGs1eHJMaW5YWWgyRG16V1REczRGZWJPUGU3NWxDOVliN3hzY3VuLWVpVm8zaWdXYWtnN1N2U0w?oc=5",
+   "src": "Sheep Esports",
+   "d": "2026-12-08T13:50:00Z",
+   "leagues": [
+    "lec"
+   ]
+  },
   {
    "t": "Mercato LoL LCS : Sentinels officialise Horder et boucle son roster pour la saison 2027",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ0w5czVOTlByTXR2bXFSamVuT1hPTTRHamFkOTFYN1hrSENqbUh2akVZVG42Y2RPSFZxOWdKdG9HVTI2RkxlOE9GeUpDRGwteGkzMTFsTHdJT1VtdFk5aEZZY2JIZU1VcXUzR1JsaU9SUW5XYm9vVXBjYkhOSUZMSFk0M2tfMG40LXJkWW1rdUNad09kR0thYTIzeURUOFp3WmhTX001YjJQTGpLTktBRFRpOWNYd1VKUmltNG85cXBtUkZ1ZHV0ekJ3?oc=5",
    "src": "Team-aAa",
-   "d": "2026-12-08T13:02:28Z",
+   "d": "2026-12-08T13:02:00Z",
    "leagues": [
     "lcs"
    ]
@@ -38,7 +47,7 @@
    ]
   },
   {
-   "t": "Mercato LoL LEC : Shifters officialise le départ de nuc, qui rejoint ZYB Esport en LFL",
+   "t": "Mercato LoL LEC : Shifters officialise le départ de nuc, le midlaner ne rejoindra pas ZYB Esport en LFL",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRjE0TVJnYUNzaTdGLWU1VXdLa0xNZ245VlRpWEpMSUZGX2dYaHN2SHA4ZWJQRnd3QXZpRTRKLTFfR1d4NU5QbUVlb3RSb1hiRnBYYnB2QllUVWVmSTMxZUV1RU9XQmJFWGgxUEw1dVpIVGF1bFk0dkQ1aFZTVlZwX2c2cFRjaUFacTZPejFTc1JPOUYtd29iSEpvRVA1MU5Uc2lOcUNGNWJuSEhCSFdWSlpyWDNPbWVLMkVwNUJYNnB5RzhKSDBR?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-07T16:33:28Z",
@@ -80,15 +89,6 @@
    "d": "2026-12-06T14:34:00Z",
    "leagues": [
     "lck"
-   ]
-  },
-  {
-   "t": "zen (Gentle Mates) : « Je nous vois vraiment gagner les Worlds »",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORVdWOElnZTNQeG1OLVk5Z01CbkJzQXg1eEk0WVhZZ3prNWFpN3Y3djZpMjVMNUU2RHBfSHN6RWNWeDJfWXJGQUNOTGpkQ2s1TDloZk9yMFk3S29kRGV6SDRRZ2JZcl82bzRsa3RvMG4xT0ZBaWwzZFdnRkdPUlExemw2UV9tVExtVXRPNDgzZVZnci1zT0xr?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-12-06T13:00:00Z",
-   "leagues": [
-    "worlds"
    ]
   },
   {
@@ -165,6 +165,16 @@
    ]
   },
   {
+   "t": "T1 - Karmine Corp - Résultats en direct",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUHd6c3BJaWlnUXdCSEpIMGhfeFVfQTdLYkJtMGRqSndSeEpmWU8yR0xjTnZYZmt6d3FVeWRsb09CZ0wyMXZPdERWb2pvN3JDZHRhZjJhVHpEbGVuRnVSRWd1QUY0NHc4RWg4MGh0alNaMUNGSjZz?oc=5",
+   "src": "Sofascore",
+   "d": "2026-12-05T08:00:00Z",
+   "leagues": [
+    "lec",
+    "lck"
+   ]
+  },
+  {
    "t": "Mercato LoL LCK : Kiwoom DRX officialise son roster 2027 avec Viper, Scout, Lucid, Duro et Haetae",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3VZWW52RkpVNlk1ZHA1UWZMVjgyNGVONXF0d0Y3aGJ4b1ZlaFNGd2xkOE5DZ3c0Nnk0dEE3eDR1VWpkdThFU1dLUWU3MTdJLVhlVlFZYy1TMHAydi1KOTBrSXNwRDI1MzVKNGducGpFaWhobGVvSHl5cDBZUFJfZzcxRFZJaGpnMk1mQ2t5WmlWQm9fb2RaY09Lblp4QldOMEhmNkVHR00zVUdWNHdEa2haMktqbTVlbUNlQnZBUG0tSG1HSHdBcFEySElhcldhQTlj?oc=5",
    "src": "Team-aAa",
@@ -232,15 +242,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFWb0JGV04wUEctTEM2dGdGYUc2T3BGVEoxaEV3Q2o3RktIdUNKbS1hVDdKcW1wOUliOEVZcENSdUY1VEF1aFRvYWlRTFd4X1Q1UzJoU1BFSWJ6b00wOVVBV3VxY1B3dzBaT3NkdF9wUTN1MW9tc2dYRnRUZ1pKN3NoTWdCYTZpcFFBUzRLRG54UEtTbVdnZy1iRVNkS0hNVUR1Vm9VVnRyNXVIUGc?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-03T07:10:54Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "Movistar KOI vs Team Vitality 1–2 | LEC 2026 Summer Week 1",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdZazlNQU9KUFFrVjZIODYyZ0Jxb054bzJsTUtubTNnQnNETXpRck9oNTBVZ1dmdUNSNzlyRWRfNnBZRHN6RmhSRWhuQWJ5ZVFIaXViMHpfc1VfeDRSWERKYWxFWmNuQnJmNGFYSEJObGxwMm5adXZuUVJXT2ZQeDkxNmp4c2k2SklNOThad0M2amlua2NvY2htcS02V2VCQkxYdA?oc=5",
-   "src": "Sheep Esports",
-   "d": "2026-12-03T01:59:34Z",
    "leagues": [
     "lec"
    ]
@@ -314,16 +315,6 @@
    "src": "Team-aAa",
    "d": "2026-12-02T07:23:32Z",
    "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "League of Legends Worlds 2018 – Le groupe de la mort pour la Team Vitality",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkFoZUxYck1NY0U2QzIzNjZMZGpYd19xcDBlRkh3ZzM2SG5NQlBPZW1vendGMnJGOGJOQUVhcWxDa2ZyMVp5YkVFVXZ4eVVINEwtVVRxeG91NjEwekMzQjJ0d1VXUXIxTGhyWXBUcFhNOVU0eXFyYXUtb3Blc0V1M1B3TnVIZTB3dklzc1ZQT0FzREt6SlhLc0JrWXVsa2xfd0E?oc=5",
-   "src": "Dexerto.fr",
-   "d": "2026-12-01T19:02:40Z",
-   "leagues": [
-    "worlds",
     "lec"
    ]
   }
