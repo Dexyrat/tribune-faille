@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:48:58Z",
+ "generated": "2026-12-13T07:54:54Z",
  "items": [
   {
    "t": "Busio annonce la couleur avec la Karmine Corp : « L’objectif est de tout gagner »",
@@ -24,6 +24,15 @@
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNlpuRk1oY2tqbENGNlBIWkRaT1JvNEUzSEV3NDM4ZktRR2hsWGxNVGtnMjZUcGxzczdvdHZtVkx1ZkE1QVE2Z0hic1FFUkthRm5vVmhrUUZLbC1IWDhfSXNkY3Q0Y0FaRUktOUpVX3B2bm9PUnVWa0g5QVlhVFZEMUhrNmxfSDFwSV9YTlFTUWRERTE2M0xHYmc3a2JobUFCODZseURUanUxWXZFOWhvY1NXZmVGNWpya2lkWEdvb05oaGVHVmI2eE1NaFM3eDJqczNLbUhpX3pad3pveGpnYWFjX2U?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-12T11:06:15Z",
+   "leagues": [
+    "lcs"
+   ]
+  },
+  {
+   "t": "Riot Games dévoile le format des LCS pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmJWRXhfLXMwYUlqV3BldUxTMTJjakpRQnFkNUV2aFFtc05ENTB4ZGNtWG1yX1JJN0lCekN4VHNlYkxQY0ZLc1BxZnNtZUZaYms2enVoZy03ektheDRrLWFYbnV0Z29NOWU2ZS1LVExhRl9RN0NLZUNvUi1FdlJZcXluWlRyNTJyNGc?oc=5",
+   "src": "E.SPORT.FR",
+   "d": "2026-12-12T11:00:00Z",
    "leagues": [
     "lcs"
    ]
@@ -71,6 +80,15 @@
    "d": "2026-12-11T11:50:00Z",
    "leagues": [
     "lec"
+   ]
+  },
+  {
+   "t": "Mercato LoL LCS : LYON officialise la prolongation de Berserker pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmNqcFBReXdwQ1V3RTMxZ1lmOWdjNTRqc2JfRlMycy1BemJuak1VdWd0N1Jtb19GemZlamZPSzNNVGtvc0MwUWFzdDhwMEpsRW5BcldxM0prUklYbFA0ajE2b3hBTXdoV043bHd5bnc5N2ZGSWRGeGpyY0dqX2JFWnVVU1dZMjlMUDNIbjZGeEtNZExnZXJ2M1BMcU15WTNqZTNqVTd1WkFROUh4LVBiaTR6Z3FPdU0?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-11T11:41:43Z",
+   "leagues": [
+    "lcs"
    ]
   },
   {
@@ -165,12 +183,30 @@
    ]
   },
   {
+   "t": "Mercato LoL LCK : Dplus KIA prolonge PoohManDu, réorganise son staff académique et boucle son intersaison 2027",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR28tUGxIRVB1U1dKNnlpdnItYm1GNGNqa2ZsWk1TcWg2Zm1meC05UmhsWmhmZ29OQW5KUFh2THJiSlI5THQ0YWp3MHZCZ3UtSW9zQUN1SXREWlJSV1FZVF80YUtEd0xkRHlNbVVGVnoyLU0tLTRXOFpFTHZ4cEVZV3VyM29fYzllRnRCWnZnVEZoSTE4TjlxMWVZZ0ZaaWZuSndpYmo3UzRGYXNERGctcU1BMGRrT2U0SDgxRnVaX09YcTFrZXVoM1FhLV9qQ3FYVF9BM1BhNHAtZzNQSk9wN3J4U1lSZFk?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-09T09:35:00Z",
+   "leagues": [
+    "lck"
+   ]
+  },
+  {
    "t": "Kameto sur les finances de la KC : \"On voit enfin la lumière au bout du tunnel\"",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVpHZjJrVFpacm9TczlhV3gzTjRxNWFsU3Y2Tl9kdmE1bjB0NmlkRkZvN2RnV0J5ZllfczJWc0FyN21yYXRvVTA2cFhMOTg3S3VpYklLcjdnVzNFRjlEQ2liblZoWDRPRDJHeW5Xa0tiYVZod1p4LXRVREVyTWJSUURleU5xQlRoUjlQam9GMU13SFhfTGs1eHJMaW5YWWgyRG16V1REczRGZWJPUGU3NWxDOVliN3hzY3VuLWVpVm8zaWdXYWtnN1N2U0w?oc=5",
    "src": "Sheep Esports",
    "d": "2026-12-08T13:50:00Z",
    "leagues": [
     "lec"
+   ]
+  },
+  {
+   "t": "Mercato LoL LCS : Sentinels officialise Horder et boucle son roster pour la saison 2027",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ0w5czVOTlByTXR2bXFSamVuT1hPTTRHamFkOTFYN1hrSENqbUh2akVZVG42Y2RPSFZxOWdKdG9HVTI2RkxlOE9GeUpDRGwteGkzMTFsTHdJT1VtdFk5aEZZY2JIZU1VcXUzR1JsaU9SUW5XYm9vVXBjYkhOSUZMSFk0M2tfMG40LXJkWW1rdUNad09kR0thYTIzeURUOFp3WmhTX001YjJQTGpLTktBRFRpOWNYd1VKUmltNG85cXBtUkZ1ZHV0ekJ3?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-08T13:02:00Z",
+   "leagues": [
+    "lcs"
    ]
   },
   {
