@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:58:40Z",
+ "generated": "2026-12-17T03:07:51Z",
  "items": [
   {
    "t": "Romain Bigeard (G2) : \"Tout gagner en Europe puis me planter aux Worlds ? Ça ne m'intéresse pas\"",
@@ -34,6 +34,15 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb1JhblExbGlYWklfMEtIY2xxVVdlQzc5dTgzdnlWTlc1MjVHWGxtaGlXQ0ZiWWxGNlhfZDlUb0dTdGNINE1WR1pXcFZSd0lUNkF0b2lGOWJVTXZBWDItX1Q4c0tQVE81cFhuSDZSUkxHWGpqSVpmRVpncGhLRDlTZG1kalJHdG0wVkpaSHZ2MTBlMHZmeEFDLXNUTW5ieFY0Q1RUbGpkNnoxb0FkM2VxUTVjMm5zUUV3eWZUNlJB?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-16T09:40:00Z",
+   "leagues": [
+    "lck"
+   ]
+  },
+  {
+   "t": "ShowMaker annonce que la saison 2027 de LCK sera normalement sa dernière sur League of Legends",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWEdEMER6OEswanc3anMtX1doaHVPeHFOZjZKYWhKejVIc2F4NG44V25UcllEaldNelJkb2p6UlhTRl9NNWpwbW1aeFJyRGd1NG44SkZ1WjZtaFVqWDR2dVh2VTU0VTV6Nm1FTlNtbkxGZUxrTkNUcnBmTlI1ZWRLSWtEMUlyYjFTSUtmWlk3M0E2WW1OVUhfTFZwQ0ZqbGZGcWhNbUg2cndBZlVCYlVjZGJrQ05DVDFNeGJlekkzcS03akZvN3hJcmFsbzg2NnFVZkFmNkN3?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-16T08:29:00Z",
    "leagues": [
     "lck"
    ]
@@ -124,15 +133,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONS1OeVNmRmJOdnVmZDgtNHJJZUdtOGZtUk14OFRhQVQ3ZGtvTk9ZVmhWZm1FWFE3aFJfT3lrREJnWktVWHphMl9hNV9Ub1lhUkRxeURYU3JqRy1iS2NwS2V4VFREQjJzREU1eUdTeXFqM2pJendPRE5sLXhnYUN3dDBlY1dmS01fcTBIWHkxbks1RlJGMkxfQUJzUVRNRUhZdDl3?oc=5",
    "src": "E.SPORT.FR",
    "d": "2026-12-13T08:00:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "Busio annonce la couleur avec la Karmine Corp : « L’objectif est de tout gagner »",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFo5U1F5bUxjbWVRSlpaWng5V29sV25xZzVpNE9tUGxTamxhWGo1WW1QY18tYUptSk1mb1RIWTA3Tk13ZzBDOUxya0E1b0tBV29KNDV1ejlFVW9nOG1ZbEpSUThuRHNEajQ2RVZQQUJOaHZhSXRyV2RSZ1ZnWlRoZEJsNEt6Tjd3OUlNYks1NVVwS2NxLUVfSmhEV3pDb2kzd2pSVWJaUlFOTkZtOW1Z?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-12-12T15:00:00Z",
    "leagues": [
     "lec"
    ]
@@ -243,15 +243,6 @@
    "d": "2026-12-10T08:54:23Z",
    "leagues": [
     "lcs"
-   ]
-  },
-  {
-   "t": "All in Blue: Le phénomène Karmine Corp – Bande-annonce",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWJJeldOYlhsN0x6UU9ZM05rNnRmNWhFdGhSajN1dlZQNmxtUkl2WE5QanJqbXQtMDYyZGlXWVBSOHVCZjY5WTNldHplLXptQXZRUjhkVnpLOHV5VjdqU2FlUzFNQ0dyVlRsaGFDLThIdGJ4SF9kcW5YaU85aWxtSg?oc=5",
-   "src": "Red Bull",
-   "d": "2026-12-10T01:00:00Z",
-   "leagues": [
-    "lec"
    ]
   }
  ]
