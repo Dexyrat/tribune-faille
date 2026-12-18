@@ -1,6 +1,15 @@
 {
- "generated": "2026-12-18T05:47:58Z",
+ "generated": "2026-12-18T12:23:03Z",
  "items": [
+  {
+   "t": "Mercato LoL LEC : GIANTX officialise son roster complet pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcl9uVHltNHJBaXJsUVUyNzBTOHZ5MkIzc3I3aFo0eXl2OEhRM053Uk9aejRMYzdzUTRPYW1wWk5ZZlpNYjdnOGNiWU9CR3VMZHNPU0RYMGtjV1RaLVYySEFucWsxQzZtQURDY0hhVkxZNmt6ODl3N2dBazl3akZZZzZWa09rNENsOVdqYnZ3RzNCSmM1R0lCbXZRdUhTd3FKWGQ2RGdPT21EUDJU?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-18T08:07:00Z",
+   "leagues": [
+    "lec"
+   ]
+  },
   {
    "t": "LEC Winter Split 2027 : le calendrier complet des cinq semaines de la saison régulière",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNnBvUzV6T1J6Rmcta3VIdGlPM3ZfZkZkbUstb1Nfam1QR1I1dzFzMEVHTUJ2ZW81M3cxejhidnVESDhmZG5hZnFkd3d1TTc2ZmtMN1NCdXVLRmliSWp2bjdGcGRGUnNKanZQdnNFLVg3RHRUQUg5M2Q2MEpUd1dUNzAtdTVPNzZUUGo0WS1aT1B3dHNDN2hYclJWZzFyM3ZvdV8wZUJNSWd1cS1nTlRZQzVXMExxQjRzaHdzcnJxZXk2UG9IRFlmSHljbEN4a3NTVl9ab3NNSVI?oc=5",
@@ -174,15 +183,6 @@
    ]
   },
   {
-   "t": "Busio annonce la couleur avec la Karmine Corp : « L’objectif est de tout gagner »",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFo5U1F5bUxjbWVRSlpaWng5V29sV25xZzVpNE9tUGxTamxhWGo1WW1QY18tYUptSk1mb1RIWTA3Tk13ZzBDOUxya0E1b0tBV29KNDV1ejlFVW9nOG1ZbEpSUThuRHNEajQ2RVZQQUJOaHZhSXRyV2RSZ1ZnWlRoZEJsNEt6Tjd3OUlNYks1NVVwS2NxLUVfSmhEV3pDb2kzd2pSVWJaUlFOTkZtOW1Z?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-12-12T15:00:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
    "t": "Mercato LoL LEC : Team Heretics officialise le recrutement de Razork pour 2027",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEJfT2x0S0o4MEQyUkpQS0s1a1FfWVAtLVA3dnBUSnZlV2hGb29uaTc1WGx2M3BqWm1veXFqeTB5SU84WFVQOVlReFNpeF9pWEJWZGlrTWhVNHNicUZKYWZ6NXJYcWMzUmRWV0hIQlhrUEdQR2RxSEhucHRBZU5aWW1xOHlDVkRlSWd2SXQxbGlNb3FCamhydjBlWnNsOXBKeGpZcWx6SDJ3cDdWQzhncnlwOU9fMTJFOGtRM1FR?oc=5",
    "src": "Team-aAa",
@@ -198,33 +198,6 @@
    "d": "2026-12-12T11:06:15Z",
    "leagues": [
     "lcs"
-   ]
-  },
-  {
-   "t": "LEC 2027 : Caedrel dévoile sa tier list, la Karmine Corp favorite devant G2 Esports",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORW10N0JxTm5aVUx3ckdBcU44VmJ2MnVPQk1YRFA2Y1hSUEtNR0tibnRNUGNGSHJUc2tEc01YVjVLWEttWnY2WXNoa29UU3M3WUdUTDlOVXh5bzVBVWFyX0g0bVR1MUh3Wjk0dlpmajNKc1c2bzRuVXNHdkwtb2dxU0Qxd0otUjFwQS05dkRXNC1rc2NQWTFaT05yY2lISXhlT01CdzYxVGlxc1Z6cGhrcF9NRnRJQWZORkY4NkVaZlVBRDg?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-12-11T11:50:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "Mercato LoL LCS : LYON officialise le recrutement de Naak Nako pour 2027",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZDRPTGJmbGRuX2o5SW9TMUJ6WHBRZ2FDbGJMTWdfT3NkSUJiUmRMX2tDZlF3a29aS0ZxZ0xJMUhWLWtVQ3dWcE1Nb0hrc1RZcUY4UmdudGNJZ1BLQU5KZDlyZXBmMjlGS0xsblpxYTkwRnhxM09Ua21zQlk3eHQtcjRsTmNpTlJBSGw0NE45QU9GMm5KVW93dUluYzBhYjJKa21pQmp6M0RfelRfbXJHRlZFOEZvZw?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-12-11T08:53:42Z",
-   "leagues": [
-    "lcs"
-   ]
-  },
-  {
-   "t": "The Game Awards 2026 : Team Vitality, Yatoro et League of Legends primés derrière GTA VI",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeGlOTEZWbjY4Z0VramI5eWZvandkemRXS0k3ZUMzZ3hFazhQZ2J0ZDhBcmlmbmo1cFdiREJiNndxaUxIYkd6bEh5ZFVnSUZkZ1NWTHd3RUllSElxMmFZSFhXV3Fwem15N1F5WUg1R01Md3d5cnZUdFVzcS1DR3lMM3VNWUtHTDdhd01GZGNHLTlKYkFyZWZxdTFydXVtZnNqanl6QkEzTWlvQ09fVzdxbmlkb2pGVGw1VFhZMktXMGhYV0RDQmxiUS13?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-12-11T07:36:34Z",
-   "leagues": [
-    "lec"
    ]
   }
  ]
