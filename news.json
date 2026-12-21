@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-21T01:56:18Z",
+ "generated": "2026-12-21T08:41:02Z",
  "items": [
-  {
-   "t": "Gen.G vs Hanwha Life Esports 3–1 | LCK 2026 Season Playoffs Round 4",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGNMYzhXQUYxU3V2ZkM4eEM4c0J6SjRkN0FIVWRBN1BNSVRJcmZTNVdYeXJuaUEySVVEdzVyd0YtQ01FZXBIMjNMUmxGeEk2VGJjRWxCX2dTbWVULU5aX2NQQmhXdEhoTVNUdUVjRHhrZi1MZGMxX3cwNGEyYlp5emZrejN0R01UYlQ2NUNrWHg1OW5pdHJIVXJpbjhIUHpod1B6QWtrcFVHZw?oc=5",
-   "src": "Sheep Esports",
-   "d": "2026-12-20T15:35:33Z",
-   "leagues": [
-    "lck"
-   ]
-  },
   {
    "t": "Melzhet (KOI) : « Nous voulons tout gagner, le LEC, le First Stand, le MSI et les Worlds »",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXBpVDVWV1NsNnczY3ZfNm9QYzc0OWZIRWJZMUZWeFVHc2I1emcwWE96Y3BPa0NYNEJSZk9fU1JtMzNST2tMLXpoanJDSGMxRkNZUERaRmVYUkx2aTJ0cVJabnI5aDI0bXJfcE9oNE1tQ1F2VmFmUHZkdWdvZGE2VldNc3lBejhlYnI4N0ZTOEgyVDFUWHNvaGNaZmFsVjRYd09VRGlpeHZVSnJmSTdQNkJlbmw3UQ?oc=5",
@@ -21,30 +12,12 @@
    ]
   },
   {
-   "t": "Xu Ji Basalt vs One Round Specialists 0–2 | PCS 2026 Spring Play-In Round 1",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb3ZCUnV4QmxoSlNldlJvZEdoRU82NVR2ZEk3UC10TnVXejNsNlNqQ2hQaHBEajJjWGJ2Q0cyRUs0U0htVzZzVXk5NlZ6cEh6SUlCdXdRV1JJRmpKVUpGM21LNG9wa243NExXLV9MYlZiMDJ5MTdMaHM1ZFp2UkpKSU5VY2lWM2J5YlNRUjRIMFAxZzF0eTZOREdkS2lReVl4blZPcHNLUjRpVXdqVW5GV3hXS1RBQU5YenlOSUp3?oc=5",
-   "src": "Sheep Esports",
-   "d": "2026-12-19T22:01:33Z",
-   "leagues": [
-    "worlds"
-   ]
-  },
-  {
    "t": "Targamas (Vitality) : \"Je n'ai aucune envie de revanche ni de rancœur envers la Karmine Corp\"",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQkF5ellST2wxSXVNdFhtVlBzcUUxN0JDMkN1MWdWVzlJQWItdElxV2RnUUpSWGxEdnBhS0kzUVVLc3dJazBCVkdnQ01lZHVWcWdtSGJwMjZ4ZVBoOC1MYzdvZ1U3dVNHUkV1MzluaUlOb3JIRzFPdk9CeXd4XzYyQXZIN3pIc1dUOTdWLTlNamdyNlhLYzJoNXZBNjdkbW5qNk9hbU5DUlJfUURfdWxoaXc2YUcyZGZqOUxtcFlQZmY?oc=5",
    "src": "E.SPORT.FR",
    "d": "2026-12-19T17:00:00Z",
    "leagues": [
     "lec"
-   ]
-  },
-  {
-   "t": "Impayés chez Dplus KIA : des reports de salaires demandés aux joueurs, la LCK suit le dossier",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjZ1UHFMZzlxZVJrR3UtbndnNzlITnV5dVRrN2JieWVrU3FmLXBRMXczWkVtazNOdktOT1NXNFBoZGwyeTV2WGxhTjBCaFZ0ckVZZjRpRHFCV0l6OXNNYkJvSkZqWkw3a2F5bG1zWnZQTjdrRnVrMDYzRVY4VDJyTlEzdDJTQ0VoXzFYUVBSeGdxMWdYeFpfeUl1bHhMcEJMSDFOeV9lS3ZIUUlnRGNNdzZOS3g5Z1dGYnFEOEczaTl1ZXdmZUtxQnRnbmJZdw?oc=5",
-   "src": "Team-aAa",
-   "d": "2026-12-19T15:11:49Z",
-   "leagues": [
-    "lck"
    ]
   },
   {
@@ -66,28 +39,10 @@
    ]
   },
   {
-   "t": "Solary vs Vitality.Bee 2–1 | LFL 2026 Summer Playoffs Round 1",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzJnbW9aY2tOTjBjcERuSmhUZEl5TzBQRkxXWGNCaU44bzMzUl84YzZTSy1NM1lYemlVc3V1SkxsNjVyRFhyMXRkQ0k1LTZzcmxUSWtlNkNQRVZ1dXFxS01MTzlzbzFhVHZsMmRwMEhveFBHM3BMVGw1RU5PZVFMOWZaR0c3RWJyNU91MDhpMzBQZFhMc3FkMkpjVQ?oc=5",
-   "src": "Sheep Esports",
-   "d": "2026-12-19T10:28:01Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
    "t": "Mercato LoL LEC : Team Vitality officialise l'arrivée de Sheo et boucle son effectif 2027",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTVNFOFlkcTNraEJmWlBsQWY0OUh3dmNZMEJFX2ZRVzZkSGZmbXRfa2RjZ2pBRjJXM0VkR0h1QUo0U2VSQVp2TWdnUmt0QmxWdDVGbTA2WFVwdmFGb1F2WlpaUDF6Zm9xV0RSb1ZyQUN6WEdJR3psVllYZ3NPd0Q1N2FwWHZlUGpTRGpPTjVlakxpMUIwMzBDUTAtajFOblNIYWdiQ1puQ045aXpsUEZOaVFRcFRIcmFxMm5nZlVLZERZVlNGUkhoc0RNVQ?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-19T08:21:06Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "Mental Rush vs Vitality Rising Bees 0–2 | EEC 2026 Playoffs Grand Final",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXlkOUxHb0pvTEpuSEN3YzhuWUY5Tzh2RUplRDc5VzhkQWhTUWdHNExVSmxDLVBGS24xLUJEWElIR1J5TEY5SGl6U0dJN1NDVlVVSm55SmR1TVFLZ3B5Q1J1blNBbVlEeWkzLUtRREdIX3RJeEV6aW5jUkFKS3Nad3FycWpoY3I4c2lEVW00WG1xZ2UwbEp2MFZWQ0xsTTZNSWZJU1BrVjhrQk5nLTA3c18xVDdaWnhL?oc=5",
-   "src": "Sheep Esports",
-   "d": "2026-12-18T22:18:46Z",
    "leagues": [
     "lec"
    ]
@@ -271,15 +226,6 @@
    "d": "2026-12-14T12:32:55Z",
    "leagues": [
     "lcs"
-   ]
-  },
-  {
-   "t": "League of Legends : Riot Games annonce son partenariat avec Louis Vuitton pour les Worlds 2019",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVS05UmhPaVFIVmM3TV9CT2pWSGVITWlZR2lqZkxWX2tTODZHWXFUZFlGdlF1UHhBU21MNDY4MmhrY0cwZ3JjZWQ2OXU0Qm1CcU9HWDNNMC1HNnp2VUVPeU9IV0M4UjFoQU1MdXVmeHk4SXd3SF83aXJVbS14U010YVk5WkJRTVBHbVU0NFYzUTdocFZTSXYyTUdBNTZmUzAySzFFVWJjX29hZ1owODRGZ01nazZ1Wk1v?oc=5",
-   "src": "Dexerto.fr",
-   "d": "2026-12-14T08:00:00Z",
-   "leagues": [
-    "worlds"
    ]
   }
  ]
