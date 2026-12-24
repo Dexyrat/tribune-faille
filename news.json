@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:44:44Z",
+ "generated": "2026-12-24T08:35:30Z",
  "items": [
   {
    "t": "Mercato LoL LEC : Shifters confirme le recrutement de SamD comme nouveau botlaner pour 2027",
@@ -38,6 +38,15 @@
    ]
   },
   {
+   "t": "LCK : Riot Games va superviser la vente du slot de Dplus KIA",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDdFNGNTbUFUYkJkcjU5LXJEVkhHQ3J5MlFDd0xWekF2c1FWMFU3bFJXRUctZDJTbGRGMDRCajdZTDZqbXhhdk5nWXRvWnR6d2ZScTg2Q2lsdVhrSzBZMktFZU9QWjMtcFd3M2k4VmRaWFlfcjZYZlJuSFdmbDRrN1NQTlNySDdTVDJKa3Y3ZWwyZ3NSRlFQMTdB?oc=5",
+   "src": "E.SPORT.FR",
+   "d": "2026-12-22T15:00:00Z",
+   "leagues": [
+    "lck"
+   ]
+  },
+  {
    "t": "Mercato LoL LEC : Shifters officialise le recrutement de Kamiloo pour la saison 2027",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHVoY25PdkJhWkdDRC1BdkVTck5KZ3ZPRXVCZzlpLWdlVTVWWWVEWkkxWF9iTndJN2FrNWlmbURKaTJNQ09lTXNqc3hZLXJoNm1ZN1JiaWRfdmFmc3NiNnE5a3VpcjJnWmNBMG1WWXY2eVJfM3F0cm5QcEI1cWZXU0hkODdHMlZDUTRNREdGNko3eTg2ZUFDSGZYUUU3RGdFN1ZKNDY0UnN6NVAwWnFqZVRHOE5uRkw5MUliZ3VrNVZSVG40bUE?oc=5",
    "src": "Team-aAa",
@@ -51,15 +60,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWUdqMmZ6ZElFbHRHS1RFRnpSRUhTQlZTd083UWxIYnBnTlR5eDNUR3RkNGhrQ0N2R1NoNUVWNkFfaFhOUW9GMndqcm11QVBaWnlseW9sN2VTdmM2M3NyclBhOGdHYVVxMHkwekN4WkxuU2UwOVNlczRsLW9zZ2RPeWVtdlFYeGgyVm1VV2Z0ZkgwR0JsVzRlOWlUem5YQ1lXT21UdW1hWHdzRnpjVDdpUG9nUkQwRTljRmJtMDd6X2tJR3NGUnBxQUJkVXdGZHNvaGxn?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-22T08:27:15Z",
-   "leagues": [
-    "lck"
-   ]
-  },
-  {
-   "t": "Faker et IU réunis pour une première : « Please Take Care of My Refrigerator » les 3 et 10 janvier",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbHlZSjFFT2RJU1gxMUhESEZ4NnZXOWMwY0M5TF8xemdWTG9BLVZGdHRuVFhVWTkwOC0ybk0wbWxXWUlPNnB1b2kyWGZ3YjBnUEZQQkt5bW5YWFk?oc=5",
-   "src": "씨네플레이",
-   "d": "2026-12-22T00:59:00Z",
    "leagues": [
     "lck"
    ]
@@ -83,21 +83,21 @@
    ]
   },
   {
+   "t": "Impayés chez Dplus KIA : des reports de salaires demandés aux joueurs, la LCK suit le dossier",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjZ1UHFMZzlxZVJrR3UtbndnNzlITnV5dVRrN2JieWVrU3FmLXBRMXczWkVtazNOdktOT1NXNFBoZGwyeTV2WGxhTjBCaFZ0ckVZZjRpRHFCV0l6OXNNYkJvSkZqWkw3a2F5bG1zWnZQTjdrRnVrMDYzRVY4VDJyTlEzdDJTQ0VoXzFYUVBSeGdxMWdYeFpfeUl1bHhMcEJMSDFOeV9lS3ZIUUlnRGNNdzZOS3g5Z1dGYnFEOEczaTl1ZXdmZUtxQnRnbmJZdw?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-19T15:11:49Z",
+   "leagues": [
+    "lck"
+   ]
+  },
+  {
    "t": "Mercato LoL : Flakked ferait son retour en ligue espagnole chez Movistar KOI Fénix pour 2027",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONDV5WEZIeTM4bnQwdjBRZEpaSGRhR2tUOWI5eXZGZzlCdFFxVi0tY1Y2VW91UGM2RzJiQ3YxN0dod08yR0RGT3Ytbk9FUU1YNUZySm16bXA3UXhhbElKaHVxVWFvcGRPaUJla1lRTjg2VHdsdGphMGw2THZvbVZ0bFUwZG1qY0tzcnA2NW1mU0sya3NTX1JHUklnVG1obVRDUEswVm9VREZ1b0FMUnJxZU5DcDM3bHNGMWdOR0FndTVuUWI4YmlKX0VLd0hYRzE4?oc=5",
    "src": "Team-aAa",
    "d": "2026-12-19T14:36:48Z",
    "leagues": [
     "lec"
-   ]
-  },
-  {
-   "t": "LCK : Dplus KIA dans la tourmente, encore plusieurs mois de salaires impayés…",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWdKdFRsdlpZcXROaWE2YTBwQjNQd3BIdWRJY1FQSWd0WVJOUUZwMXE5eGhmd205R19iNkw3blpaZG0xZC1pU1BnaWJaSDJ5NnA0NEtEQjFIQ2tZTUdHUkltUk9NU1RQdjVzU2FDdHM2cngyeThmbjRNUkRhM05TbzM2eHV1cWZUSEJMMWs1OUtrcU8xWlNXWHFIUVVoR0Q5ZWFFVndleGRBdUVxU0E?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-12-19T09:00:00Z",
-   "leagues": [
-    "lck"
    ]
   },
   {
@@ -116,6 +116,15 @@
    "d": "2026-12-18T16:39:06Z",
    "leagues": [
     "lec"
+   ]
+  },
+  {
+   "t": "Salaires impayés chez Dplus KIA : l'agence de ShowMaker sort du silence et exige un règlement rapide",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVNNNmtYZVZ6c1Noc2VKMEZfam1ta0E5ZWMzRkdUY1NmWmtjeVRHQlJpanVybEZwYTh1TlNEMUt2NzRTWmVXQnRxNzNvNVJLYzVLUU9WY1BEaENlWXdLVzVPSmxsYkdlUDF3SE5CalQ4MEdOcnhjZTlXWHNHM0o0SnN6VXhlTXlUcHpKMWpNdzN1THN3TUxNY09QWHBGQU5xc1RMU05KcmRMWWcwS1B0NEtXVVNOS0ZVMDlFYmxBOFo2clIwXy1mNF9WM1E3QUdDVmt3VkQ5UnRJZw?oc=5",
+   "src": "Team-aAa",
+   "d": "2026-12-18T11:54:36Z",
+   "leagues": [
+    "lck"
    ]
   },
   {
@@ -170,24 +179,6 @@
    "d": "2026-12-17T10:32:00Z",
    "leagues": [
     "lcs"
-   ]
-  },
-  {
-   "t": "Karmine Corp, G2, Vitality… les rosters LEC au complet pour 2027",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUk3RmFVWkJWTU83MlFRSjNEWWItVmEzOVZwTmpnMXpzeHFBWmJWMlB4QTlsWUQ5VGVCM3JNRk5reURtNGdTdm9VUGtnejVrZmFDUVZaTk5DNXU3TDlWNzAyaTZQMWswQjVRbVZyNHhMM1IySnZNQVFGZVBITEFwZVotSldya1g3Yk5hYk9LMllDakxRNXM4eGFGNU4yWF9pU0I4aEp3?oc=5",
-   "src": "E.SPORT.FR",
-   "d": "2026-12-17T08:00:00Z",
-   "leagues": [
-    "lec"
-   ]
-  },
-  {
-   "t": "LCK Awards 2026 : Chovy rafle 5 trophées, Faker bredouille",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TMnhHSHk5cDltSDc0VmRuc2l1RU5kOTR0cDN3bldTeWRlZzN3THZzUHQ5QUpQb19CRUUxczdDR0FrdFVJRjVwSF8xa3VzaHVadW96bmRuNjBXRmJIclE?oc=5",
-   "src": "pro-gamer.fr",
-   "d": "2026-12-17T07:38:01Z",
-   "leagues": [
-    "lck"
    ]
   }
  ]
